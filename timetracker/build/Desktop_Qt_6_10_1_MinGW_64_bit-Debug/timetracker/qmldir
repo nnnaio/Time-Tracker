@@ -1,0 +1,6 @@
+module timetracker
+typeinfo apptimetracker.qmltypes
+prefer :/qt/qml/timetracker/
+Main 254.0 Main.qml
+depends QtQuick
+

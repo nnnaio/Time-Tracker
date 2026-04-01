@@ -1,0 +1,15 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                    ],
+                    "filePath": "D:/cursach3sem/timetracker/Main.qml"
+                }
+            ],
+            "moduleId": "timetracker(apptimetracker)"
+        }
+    ]
+}

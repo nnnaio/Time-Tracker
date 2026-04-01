@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/timetracker">
+    <file alias="qmldir">D:/cursach3sem/timetracker/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/timetracker/qmldir</file>
+  </qresource>
+</RCC>
+

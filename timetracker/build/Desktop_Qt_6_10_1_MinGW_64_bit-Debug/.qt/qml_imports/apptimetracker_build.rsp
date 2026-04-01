@@ -1,0 +1,14 @@
+-rootPath
+D:/cursach3sem/timetracker
+-cmake-output
+-output-file
+D:/cursach3sem/timetracker/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/qml_imports/apptimetracker_build.cmake
+-importPath
+D:/cursach3sem/timetracker/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/timetracker
+-importPath
+D:/cursach3sem/timetracker/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug
+-importPath
+D:/qt/Qt/6.10.1/mingw_64/qml
+-qrcFiles
+D:/cursach3sem/timetracker/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/qmake_timetracker.qrc
+D:/cursach3sem/timetracker/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/apptimetracker_raw_qml_0.qrc

@@ -1,0 +1,10 @@
+# ninja log v6
+3	854	7967311965084662	AppUsageMonitor_autogen/timestamp	5ed7d8901f66df3e
+3	854	7967311965084662	AppUsageMonitor_autogen/mocs_compilation.cpp	5ed7d8901f66df3e
+3	854	7967311965084662	D:/cursach3sem/timetracker/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/AppUsageMonitor_autogen/timestamp	5ed7d8901f66df3e
+3	854	7967311965084662	D:/cursach3sem/timetracker/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/AppUsageMonitor_autogen/mocs_compilation.cpp	5ed7d8901f66df3e
+865	4146	7967311966085642	CMakeFiles/AppUsageMonitor.dir/main.cpp.obj	896633f1958bd37e
+860	4268	7967311966044369	CMakeFiles/AppUsageMonitor.dir/AppUsageMonitor_autogen/mocs_compilation.cpp.obj	762a73d68c4efa31
+873	5116	7967311966161753	CMakeFiles/AppUsageMonitor.dir/mainwindow.cpp.obj	18d9e3e5efca6557
+869	5310	7967311966120427	CMakeFiles/AppUsageMonitor.dir/appmonitor.cpp.obj	4760ba4663784a91
+5310	5546	7967312010546701	AppUsageMonitor.exe	c73c1bf73a47299

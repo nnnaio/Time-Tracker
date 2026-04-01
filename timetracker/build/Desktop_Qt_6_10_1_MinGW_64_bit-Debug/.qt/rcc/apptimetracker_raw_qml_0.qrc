@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/timetracker/">
+    <file alias="Main.qml">D:/cursach3sem/timetracker/Main.qml</file>
+  </qresource>
+</RCC>
+

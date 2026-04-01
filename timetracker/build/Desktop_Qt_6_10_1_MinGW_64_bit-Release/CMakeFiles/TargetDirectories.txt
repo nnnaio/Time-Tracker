@@ -1,0 +1,5 @@
+D:/cursach3sem/timetracker/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/CMakeFiles/AppUsageMonitor.dir
+D:/cursach3sem/timetracker/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/CMakeFiles/edit_cache.dir
+D:/cursach3sem/timetracker/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/CMakeFiles/rebuild_cache.dir
+D:/cursach3sem/timetracker/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/CMakeFiles/AppUsageMonitor_autogen_timestamp_deps.dir
+D:/cursach3sem/timetracker/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/CMakeFiles/AppUsageMonitor_autogen.dir
